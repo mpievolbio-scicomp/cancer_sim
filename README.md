@@ -129,7 +129,7 @@ downloaded:
 
 ### Alternative 1: `conda`
 #### New conda environment
-We [provide](provide) an `environment.yml` to be consumed by `conda`. To create a
+We provide an [`environment.yml`](environment.yml) for `conda`. To create a
 fully self-contained conda environment (named `casim`):
 
     $> conda env create -n casim --file environment.yml
